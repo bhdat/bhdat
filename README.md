@@ -1,16 +1,36 @@
 # Bui Huu Dat
 
-**Telecommunications & AI Specialist**  
-Writing technical monographs, architecture analyses, and field notes at **[buihuudat.com](https://buihuudat.com)**.
+**AI, Security & Telecom Specialist**  
+Writing technical monographs, architecture analyses, and field notes on production AI systems, infrastructure defense against autonomous AI threats, and carrier-grade telecom networks at **[buihuudat.com](https://buihuudat.com)**.
+
+---
+
+### Focus & Active Projects
+
+- **AI SaaS Platform** — [hiai.vn](https://hiai.vn) *(Applied AI products & workflows by HiAI Labs)*
+- **Technical Monograph & Brand** — [buihuudat.com](https://buihuudat.com) *(AI Engineering, Infrastructure Security, and Telecom Architecture)*
+- **Open Source** — Building open benchmarks and deterministic guardrails at the intersection of AI, Security, and Telecom (`telco-bench`, NetOps safety, AI evaluation).
+- **Open Knowledge (Free Books & Courses)** — [datsanta.com](https://datsanta.com)
+
+---
+
+### Core Stack
+
+| Domain | Technologies & Focus |
+| :--- | :--- |
+| **AI Engineering** | Applied AI, LLM Systems, AI Agents, Evaluation & Guardrails, AIOps, AI SaaS |
+| **Security** | Infrastructure & Carrier Security, Defense Against Autonomous AI Bots/Agents, Zero-Trust, BGP/RPKI & Control-Plane Hardening |
+| **Telecommunications** | IP/MPLS, SRv6, Datacom, Fixed & 3G/4G/5G Core, NetOps & YANG Automation |
+| **Web, Backend & Ops** | TypeScript, Astro, Next.js, Node.js, Supabase, Neon, Docker, Cloudflare Workers, GitHub Actions |
 
 ---
 
 ### Background
 
 - `Present` · **Founder & Principal Engineer — HiAI Labs**  
-  Independent Telecom & AI Engineering (OPC), building applied AI products and open-source engineering tools.
+  Independent AI, Security & Telecom Engineering (OPC), building applied AI products and open-source engineering tools.
 
-- `2009–2018` · **Viettel Group** *(9 years — National-Scale IP/MPLS, Fixed & 3G/4G/5G Carrier Networks)*
+- `2009–2018` · **Viettel Group** *(9 years — National-Scale Carrier Networks & Infrastructure Security)*
   - **Head of Fixed Network Technical Department**, *Viettel Telecom*
   - **Head of Infrastructure Security Division**, *Information Security Department, Viettel Group*
   - **Technical Specialist**, *Group Technical Department, Viettel Group*
@@ -22,25 +42,6 @@ Writing technical monographs, architecture analyses, and field notes at **[buihu
 - `1999–2004` · **Education & Professional Training**
   - **Huawei Southeast Asia Regional Training Center (Malaysia)** — Intensive Datacom Engineering Program *(post-graduation)*.
   - **Hanoi University of Science and Technology (HUST)** — Engineering Degree *(1999–2004)*.
----
-
-### Focus & Active Projects
-
-- **Technical Monograph & Brand** — [buihuudat.com](https://buihuudat.com) *(Telecom architecture, NetOps, and production AI systems)*
-- **AI SaaS Platform** — [hiai.vn](https://hiai.vn)
-- **Open Knowledge (Free Books & Courses)** — [datsanta.com](https://datsanta.com)
-- **Open Source** — Building deterministic tools for AI Engineering, SEO/AEO/GEO, and Network Automation.
-
----
-
-### Core Stack
-
-| Domain | Technologies & Focus |
-| :--- | :--- |
-| **Telecommunications** | IP/MPLS, SRv6, Datacom, 3G/4G/5G Core, NetOps & Automation |
-| **AI Engineering** | Applied AI, LLM Systems, AI Agents, Evaluation & Guardrails, AI SaaS |
-| **Web & Backend** | TypeScript, Astro, Next.js, React, Node.js, Supabase, Neon, Better-Auth |
-| **Infrastructure & CI/CD** | Linux, Docker, Nginx, Cloudflare Workers, GitHub Actions |
 
 ---
 
@@ -56,4 +57,5 @@ Writing technical monographs, architecture analyses, and field notes at **[buihu
 
 - **Website**: [buihuudat.com](https://buihuudat.com)
 - **Email**: [contact@datsanta.com](mailto:contact@datsanta.com)
+- **AI Platform**: [hiai.vn](https://hiai.vn)
 - **Knowledge Hub**: [datsanta.com](https://datsanta.com)
