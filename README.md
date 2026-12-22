@@ -1,29 +1,55 @@
-# Hi, I'm Dat 👋
+# Bui Huu Dat
 
-## ℹ️ About Me
-I'm a writer and self-published author with books available on Gumroad and Amazon Kindle.
+    **Telecommunications & AI Specialist**
+    Writing technical monographs, architecture analyses, and field notes at
+    **https://buihuudat.com**.
 
-## 🔭 Currently Working On
-- AI Platform SaaS: [https://hiai.vn](https://hiai.vn)
-- Agentic AI for Education: [https://usiwai.com](https://usiwai.com)
-- Books, Courses LMS:  [https://datsanta.com](https://datsanta.com)
+    ---
 
-## 🎯 Life Goals
-- 📖 Publish 100 books
-- ✈️ Travel to 100 countries
+    ### Background
 
-## 💼 Professional Background
-- 🎓 **Education**: Hanoi University of Science and Technology
-- 📡 **Previous**: 15 years in telecommunications (IP/MPLS, 3G/4G/5G network design) at Huawei Technologies (Malaysia)
-- 💻 **Current**: Full-stack developer specializing in Next.js and AI engineering
+    - **Current** — Independent Telecom & AI Engineering (OPC), building applied AI products and
+    open-source engineering tools.
+    - **Huawei Technologies Vietnam** — Datacom Leader *(5 years)*, leading data communication
+    architectures and large-scale carrier network solutions.
+    - **Viettel Group** — Telecommunications Network Engineer *(9 years)*, designing IP/MPLS and
+    3G/4G/5G carrier networks.
+    - **Education** — Hanoi University of Science and Technology (HUST).
 
-## 🛠️ Tech Stack
-- **Frontend**: Next.js, React, TypeScript
-- **Backend**: Node.js, Supabase, Neon, Better-auth
-- **Infrastructure**: Server, Docker, Nginx ...
-- **DevOps**: GitHub Actions, CI/CD automation
-- **AI/ML**: Building AI-powered SaaS solutions
+    ---
 
-## 📫 Contact
-- Email: [contact@datsanta.com](mailto:contact@datsanta.com)
-- Website: [https://datsanta.com](https://datsanta.com)
+    ### Focus & Active Projects
+
+    - **Technical Monograph & Brand** — https://buihuudat.com *(Telecom architecture, NetOps, and
+    production AI systems)*
+    - **AI SaaS Platform** — https://hiai.vn
+    - **Open Knowledge (Free Books & Courses)** — https://datsanta.com
+    - **Open Source** — Building deterministic tools for AI Engineering, SEO/AEO/GEO, and Network
+    Automation.
+
+    ---
+
+    ### Core Stack
+
+    | Domain | Technologies & Focus |
+    | :--- | :--- |
+    | **Telecommunications** | IP/MPLS, SRv6, Datacom, 3G/4G/5G Core, NetOps & Automation |
+    | **AI Engineering** | Applied AI, LLM Systems, AI Agents, Evaluation & Guardrails, AI SaaS |
+    | **Web & Backend** | TypeScript, Astro, Next.js, React, Node.js, Supabase, Neon, Better-Auth |
+    | **Infrastructure & CI/CD** | Linux, Docker, Nginx, Cloudflare Workers, GitHub Actions |
+
+    ---
+
+    ### Long-Term Ambitions
+
+    - Contribute practical, open-source software to the engineering community.
+    - Publish 100 books.
+    - Travel to 100 countries.
+
+    ---
+
+    ### Connect
+
+    - **Website**: https://buihuudat.com
+    - **Email**: [contact@datsanta.com](mailto:contact@datsanta.com)
+    - **Knowledge Hub**: https://datsanta.com
