@@ -4,7 +4,6 @@
     Writing technical monographs, architecture analyses, and field notes at
     **https://buihuudat.com**.
 
-    ---
 
     ### Background
 
@@ -16,7 +15,7 @@
     3G/4G/5G carrier networks.
     - **Education** — Hanoi University of Science and Technology (HUST).
 
-    ---
+
 
     ### Focus & Active Projects
 
@@ -27,7 +26,7 @@
     - **Open Source** — Building deterministic tools for AI Engineering, SEO/AEO/GEO, and Network
     Automation.
 
-    ---
+
 
     ### Core Stack
 
@@ -38,7 +37,7 @@
     | **Web & Backend** | TypeScript, Astro, Next.js, React, Node.js, Supabase, Neon, Better-Auth |
     | **Infrastructure & CI/CD** | Linux, Docker, Nginx, Cloudflare Workers, GitHub Actions |
 
-    ---
+
 
     ### Long-Term Ambitions
 
@@ -46,7 +45,7 @@
     - Publish 100 books.
     - Travel to 100 countries.
 
-    ---
+
 
     ### Connect
 
