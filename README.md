@@ -7,11 +7,21 @@ Writing technical monographs, architecture analyses, and field notes at **[buihu
 
 ### Background
 
-- **Current** — Independent Telecom & AI Engineering (OPC), building applied AI products and open-source engineering tools.
-- **Huawei Technologies Vietnam** — Datacom Leader *(5 years)*, leading data communication architectures and large-scale carrier network solutions.
-- **Viettel Group** — Telecommunications Network Engineer *(9 years)*, designing IP/MPLS and 3G/4G/5G carrier networks.
-- **Education** — Hanoi University of Science and Technology (HUST).
+- `Present` · **Founder & Principal Engineer — HiAI Labs**  
+  Independent Telecom & AI Engineering (OPC), building applied AI products and open-source engineering tools.
 
+- `2009–2018` · **Viettel Group** *(9 years — National-Scale IP/MPLS, Fixed & 3G/4G/5G Carrier Networks)*
+  - **Head of Fixed Network Technical Department**, *Viettel Telecom*
+  - **Head of Infrastructure Security Division**, *Information Security Department, Viettel Group*
+  - **Technical Specialist**, *Group Technical Department, Viettel Group*
+
+- `2004–2009` · **Huawei Technologies Vietnam** *(5 years)*
+  - **Datacom Team Leader & Southeast Asia Regional Specialist** — Led carrier-grade data communication architectures and regional deployments.
+  - **Access Network Engineer** — Core access network design, integration, and delivery.
+
+- `1999–2004` · **Education & Professional Training**
+  - **Huawei Southeast Asia Regional Training Center (Malaysia)** — Intensive Datacom Engineering Program *(post-graduation)*.
+  - **Hanoi University of Science and Technology (HUST)** — Engineering Degree *(1999–2004)*.
 ---
 
 ### Focus & Active Projects
