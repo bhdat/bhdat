@@ -56,6 +56,6 @@ Writing technical monographs, architecture analyses, and field notes on producti
 ### Connect
 
 - **Website**: [buihuudat.com](https://buihuudat.com)
-- **Email**: [contact@datsanta.com](mailto:contact@datsanta.com)
+- **Email**: [contact@buihuudat.com](mailto:contact@buihuudat.com)
 - **AI Platform**: [hiai.vn](https://hiai.vn)
 - **Knowledge Hub**: [datsanta.com](https://datsanta.com)
